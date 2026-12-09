@@ -13,7 +13,7 @@ Co-expression has almost always been shown to be superior for phosphoprotein yie
 Follow the base innoculation protocol and at induction time that is typical of the vector backbone, then add both IPTG and L-arabinose during the induction phase. Typically we use 0.5mM IPTG and 0.5% L-arabinose. Induction times are best for 4 hours at 37C or overnight at 18C. 
 
 # Serial Induction
-Follow the base innoculation protocol. Add IPTG and induce overnight at 18C, the next morning move the culture to 37C and add L-arabinose for 4 hours. 
+Follow the base innoculation protocol. Add IPTG and induce overnight at 18C. The next morning, pellet and remove the growth media, resuspend in fresh LB and antiboditics, then add L-arabinose (0.5%) and place at 37C for one hour before proceeding with pelleting, lysis, and purification. 
 
 # In vitro kinase Reactions
 Follow the process of purifying your substrate. After initial binding and washes, resuspend the beads in kinase lysate and then supplement the reaction with ATP (for a final concentration of 0.5mM ATP). Run the reaction for 1 hour at 30C. Then, either refresh the reaction by pelleting and resuspending again in ATP-supplemented kinase lysate and reacting for another hour, or immediately proceed with washing and elutions as normal. We found either increasing the concentration of kinase lysate (by moving to a 20:1 pellet:lysis volume) or repeating the kinase reaction with fresh lysate performed best at improving yield. Kinase lysate 
