@@ -24,5 +24,6 @@ Follow the process of purifying your substrate. After initial binding and washes
 3. Pellet and lyse the kinase E. coli using your standard procedure (bead beating, sonication, etc.) and using a buffer that is compatible with kinase reactions (we use 50mM Tris-HCl, 10mM MgCl2, 0.1mM EDTA, 2mM DTT, 0.01% Brij 23 at pH 7.5), supplemented with protease and phosphatase inhibitors.
 4. Clear the lysis (removing cell body fragments by centrifugation).
 5. Store cleared lysates at -80C. Be sure to monitor kinase activity and consider limiting storage time or altering lysate buffer for improved long-term storage. We typically use kinase lysates within a month of producing cleared lysate.
+   
 *Note:* Where we typically use 10mL of liquid culture that is pelleted and then lysed in 1mL of lysate buffer (10:1), we found increasing the overall concentration by pelleting 20mL of liquid culture and lysing in 1mL improves reactions. 
 
